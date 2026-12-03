@@ -1,0 +1,19 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.profile {
+  width: 300px;
+  border: 1px solid #ccc;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: lightblue;
+}
+.profile button {
+  background-color: royalblue;
+  border: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-top: 20px;
+}
